@@ -1,0 +1,38 @@
+{
+    "name": "gateway",
+    "version": "0.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "tsx watch src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "lint": "eslint ."
+    },
+    "dependencies": {
+        "@repo/common": "workspace:*",
+        "@repo/logger": "workspace:*",
+        "cors": "^2.8.5",
+        "dotenv": "^17.2.3",
+        "express": "^4.18.2",
+        "express-rate-limit": "^8.2.1",
+        "helmet": "^7.1.0",
+        "http-proxy-middleware": "^2.0.6",
+        "morgan": "^1.10.0",
+        "socket.io": "^4.8.1",
+        "swagger-ui-express": "^5.0.1",
+        "yamljs": "^0.3.0"
+    },
+    "devDependencies": {
+        "@repo/eslint-config": "workspace:*",
+        "@repo/tsconfig": "workspace:*",
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/http-proxy-middleware": "^1.0.0",
+        "@types/morgan": "^1.9.9",
+        "@types/node": "^20.10.0",
+        "@types/swagger-ui-express": "^4.1.8",
+        "@types/yamljs": "^0.2.34",
+        "tsx": "^4.6.2",
+        "typescript": "^5.3.0"
+    }
+}
